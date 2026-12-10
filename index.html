@@ -70,6 +70,9 @@
   .stack{display:grid;gap:14px}
   .badge{width:260px;height:260px;border-radius:50%;margin:28px auto 0}
   #ddr .p-head>div:first-child{text-align:center}
+  .eq{display:flex;flex-direction:column;gap:2px;margin-bottom:12px}
+  .eq .mono{color:var(--amber)}
+  .eq .ex{color:var(--mid);font-size:12.5px}
   .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
   .ph{aspect-ratio:4/3;background:var(--soft);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;color:var(--mid);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
 
@@ -304,7 +307,11 @@
         <p>Accessibility is the first thing I consider in every design, so the tool is built around access compliant routes. I designed the logic, the rules and the interface and tested it over fifteen versions; the code was written with Claude. It's now used by landscape architects and urban designers on live public realm projects, and it runs as an app on my phone on site.</p>
         <dl class="specs">
           <dt>Solves</dt><dd>Any two values in, the rest out</dd>
-          <dt>Maths</dt><dd class="mono">&Delta;h = |end &minus; start| &times; 1000 &nbsp;/&nbsp; n = d &divide; &Delta;h &nbsp;/&nbsp; % = 100 &divide; n</dd>
+          <dt>Maths</dt><dd>
+            <div class="eq"><span class="mono">&Delta;h = |end &minus; start| &times; 1000</span><span>Level difference in mm. Ignore the sign, a fall and a rise count the same.</span><span class="ex">8.300 &minus; 7.700 = 0.600 m = 600 mm</span></div>
+            <div class="eq"><span class="mono">n = d &divide; &Delta;h</span><span>Distance divided by level difference gives the n in 1:n.</span><span class="ex">12000 &divide; 600 = 1:20</span></div>
+            <div class="eq"><span class="mono">% = 100 &divide; n</span><span>The same slope as a percentage.</span><span class="ex">100 &divide; 20 = 5%</span></div>
+          </dd>
           <dt>Checks</dt><dd>Gradient band, flight length, landings needed</dd>
           <dt>Units</dt><dd>Levels in m, dimensions in mm</dd>
           <dt>Runs</dt><dd>In the browser, installable on a phone</dd>
