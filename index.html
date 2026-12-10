@@ -72,6 +72,11 @@
   #ddr .p-head>div:first-child{text-align:center}
   .key{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin-bottom:6px}
   .key .mono{color:var(--amber)}
+  .more{margin-top:18px}
+  .more summary{cursor:pointer;list-style:none;display:inline-block;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:13px;color:var(--ink)}
+  .more summary::-webkit-details-marker{display:none}
+  .more[open] summary{margin-bottom:18px}
+  .totop{opacity:0;pointer-events:none;transition:opacity .2s;position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:rgba(28,27,25,.9);border:1px solid var(--line);color:var(--ink);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:18px;z-index:20}
   .eq{display:flex;flex-direction:column;gap:2px;margin-bottom:12px}
   .eq .mono{color:var(--amber)}
   .eq .ex{color:var(--mid);font-size:12.5px}
@@ -86,7 +91,7 @@
   footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:12px;color:var(--mid);letter-spacing:.06em}
 
   @media (max-width:820px){
-    nav{display:none}
+    nav a{margin-left:16px;font-size:11px}
     .hero{padding-top:64px;padding-bottom:48px}
     .p-head,.about,.hero{grid-template-columns:1fr;gap:20px}
     .hero-about{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:28px}
@@ -100,7 +105,7 @@
   }
 </style>
 </head>
-<body>
+<body id="top">
 
 <header>
   <div class="wrap bar">
@@ -112,7 +117,7 @@
   </div>
 </header>
 
-<main id="top">
+<main>
   <section class="wrap hero">
     <div>
     <h1>Things I make on my own time</h1>
@@ -127,7 +132,7 @@
       <div class="lbl2">About</div>
       <p class="lead">Architect and urbanist from the heart of the Amazon: Amazonas, Brazil. Based in Dublin since 2016.</p>
       <p>I hold a degree in Architecture and Urban Planning from the University of Mogi das Cruzes and a postgraduate qualification in Furniture Design and Fabrication from SENAC, São Paulo. I spent eight years in practice in Brazil, working mainly on retail design for brands including Adidas, Oakley and Sunglass Hut, as well as exhibition and product design.</p>
-      <p>Since moving to Ireland I have worked in landscape architecture and urban design, on public realm projects across Ireland, Northern Ireland and Scotland. Accessibility is central to my approach, and wheelchair users are always my starting point.</p>
+      <p>Since moving to Ireland I have worked in landscape architecture and urban design, on public realm projects across Ireland, Northern Ireland and Scotland. Accessibility is central to my approach, and wheelchair users are always my starting point. A professional portfolio is available on request.</p>
       <div class="links"><a href="https://www.instagram.com/amud.matheus/" target="_blank" rel="noopener">Instagram</a></div>
     </aside>
   </section>
@@ -151,7 +156,7 @@
         <div class="tag">Sculptural light</div>
       </div>
       <div class="p-text">
-        <p>A study in how structure, material and light work together. Printed modules diffuse the light in layers, bamboo verticals set the rhythm, and a single rattan helix wraps the form and holds it together.</p>
+        <p>HUG is built from three materials. Printed modules stack up the centre and diffuse the light in layers, bamboo sticks run vertically around them, and a single length of rattan wraps the whole form in a helix and holds it together.</p>
         <p>The piece is lit by a single 5W LED. The form controls the light, and the helix casts shadows that shift as you move around it.</p>
         <dl class="specs">
           <dt>Modules</dt><dd>PLA, printed on a Bambu Lab A1 Mini</dd>
@@ -190,25 +195,29 @@
     <div class="gallery">
       <figure class="w4 tall"><img loading="lazy" decoding="async" src="img/lamps-family.jpg" alt="Torch in blue PETG and white PLA, next to HUG, all switched on at dusk"><figcaption>Blue PETG and white PLA Torch, next to HUG</figcaption></figure>
       <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-plant.jpg" alt="Torch switched on in front of a peace lily"><figcaption>Second prototype</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-blue-shells.jpg" alt="The two blue shells overlapping, light glowing between them"><figcaption>Blue PETG, two shells</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-detail.jpg" alt="Close up of the sticks against the glowing shell"><figcaption>Detail</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-sketch.jpg" alt="Red pen sketch of Torch split into three sections on a base"><figcaption>Sketch</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-model.jpg" alt="Wireframe of the Torch shells in 3ds Max, split into sections"><figcaption>3D model</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-print.jpg" alt="A Torch section printing on a Bambu Lab printer"><figcaption>Printing</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-xl-sections.jpg" alt="Full scale shell sections laid out side by side"><figcaption>Sections, dry fitted</figcaption></figure>
+    </div>
+    <details class="more"><summary>Show all photos (12 more)</summary>
+    <div class="gallery">
       <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-lit.jpg" alt="Torch from the front, light through the printed shell"><figcaption>Light through the shell</figcaption></figure>
       <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-side.jpg" alt="Torch from the side, the two shells and the sticks"><figcaption>Two shells</figcaption></figure>
       <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/lamps-family-2.jpg" alt="The blue PETG Torch lit, against a window"><figcaption>Blue transparent PETG</figcaption></figure>
       <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-blue-full.jpg" alt="The blue PETG Torch lit from inside, two curved shells"><figcaption>Blue PETG, lit</figcaption></figure>
-      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-blue-shells.jpg" alt="The two blue shells overlapping, light glowing between them"><figcaption>Blue PETG, two shells</figcaption></figure>
       <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-blue-close.jpg" alt="Close up of the blue printed surface, layer lines catching the light"><figcaption>Blue PETG, surface</figcaption></figure>
-      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-detail.jpg" alt="Close up of the sticks against the glowing shell"><figcaption>Detail</figcaption></figure>
-      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-top.jpg" alt="Looking into the top of the shell"><figcaption>Detail</figcaption></figure>
-      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-sketch.jpg" alt="Red pen sketch of Torch split into three sections on a base"><figcaption>01 Sketch</figcaption></figure>
-      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-model.jpg" alt="Wireframe of the Torch shells in 3ds Max, split into sections"><figcaption>02 3D model</figcaption></figure>
-      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-print.jpg" alt="A Torch section printing on a Bambu Lab printer"><figcaption>03 Printing</figcaption></figure>
-      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-first.jpg" alt="First small Torch prototype on a wire stand, switched on"><figcaption>04 First prototype</figcaption></figure>
-      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-scale.jpg" alt="Second prototype held next to the smaller first one"><figcaption>05 Scaling up</figcaption></figure>
-      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-xl-print.jpg" alt="A full scale Torch section printing in translucent amber PLA"><figcaption>06 Full scale, printing</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-top.jpg" alt="Looking into the top of the shell"><figcaption>Detail</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-first.jpg" alt="First small Torch prototype on a wire stand, switched on"><figcaption>First prototype</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-scale.jpg" alt="Second prototype held next to the smaller first one"><figcaption>Scaling up</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-xl-print.jpg" alt="A full scale Torch section printing in translucent amber PLA"><figcaption>Full scale, printing</figcaption></figure>
       <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-xl-print-top.jpg" alt="Looking down into a full scale section on the print bed"><figcaption>From above</figcaption></figure>
       <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-xl-surface.jpg" alt="Close up of the printed surface texture"><figcaption>Surface</figcaption></figure>
-      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-xl-sections.jpg" alt="Full scale shell sections laid out side by side"><figcaption>07 Sections, dry fitted</figcaption></figure>
-      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-xl-inspect.jpg" alt="Matheus holding up a full scale shell section to check it"><figcaption>08 Checking each piece</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-xl-inspect.jpg" alt="Matheus holding up a full scale shell section to check it"><figcaption>Checking each piece</figcaption></figure>
     </div>
+    </details>
   </section>
 
   <!-- 03 SWORDFISH -->
@@ -341,13 +350,13 @@
       <div>
         <div class="num">Game, 2026</div>
         <h2>Dodgy Dublin Redemption</h2>
-        <div class="tag">A comedy game about Dublin</div>
+        <div class="tag">A parody of life in Dublin</div>
         <img class="badge" src="img/ddr-badge.jpg" alt="Dodgy Dublin Redemption badge: a seagull in sunglasses holding a box of chips">
       </div>
       <div class="p-text">
-        <p>Dodgy Dublin Redemption is a comedy platform game set in Dublin, created to mark ten years of living in the city. Each stage follows a real route: from Drury Street to the GPO, along the Grand Canal, through Kilmainham and the Liberties at Halloween, and on a night out that ends at a taxi rank at 3am.</p>
-        <p>The humour comes from everyday city life, from the queue for a slice to the seagulls after your chips and the bouncer asking how many drinks you have had. Characters and jokes return across stages, which gives regular players something to look out for.</p>
-        <p>I wrote the stories, characters and dialogue and art directed the game. The code was written using Claude and the voices produced with ElevenLabs. It is free to play in any browser and can be installed on a phone. A Christmas stage is in development.</p>
+        <p>Dodgy Dublin Redemption is a comedy game I made after ten years of living in Dublin. The title is a play on Red Dead Redemption, and the game is a parody built entirely from things I have seen on the streets of the city.</p>
+        <p>Each stage follows a real route: from Drury Street to the GPO, along the Grand Canal, through Kilmainham and the Liberties at Halloween, and on a night out that ends at a taxi rank at 3am. Along the way you meet the queue for a slice, seagulls after your chips, a bouncer asking how many drinks you have had and a taxi driver who will not take you home because it is too close. Characters return in later stages, so regular players pick up the running jokes.</p>
+        <p>It is the comedy side of what I do, built on observation rather than technical detail. I wrote the stories, characters and dialogue and art directed the game. The code was written with Claude and the voices produced with ElevenLabs. It is free to play in any browser and can be installed on a phone, and a Christmas stage is in development.</p>
         <dl class="specs">
           <dt>Stages</dt><dd>City centre, the canal, Halloween and a night out</dd>
           <dt>Platform</dt><dd>Browser, installable on a phone</dd>
@@ -368,5 +377,7 @@
 <footer>
   <div class="wrap">© Matheus Amud. All work shown is personal work.</div>
 </footer>
+<a class="totop" href="#top" aria-label="Back to top">&uarr;</a>
+<script>(function(){var t=document.querySelector(".totop");function f(){var on=scrollY>900;t.style.opacity=on?1:0;t.style.pointerEvents=on?"auto":"none"}addEventListener("scroll",f,{passive:true});f()})();</script>
 </body>
 </html>
