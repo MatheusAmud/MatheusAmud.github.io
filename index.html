@@ -70,6 +70,8 @@
   .stack{display:grid;gap:14px}
   .badge{width:260px;height:260px;border-radius:50%;margin:28px auto 0}
   #ddr .p-head>div:first-child{text-align:center}
+  .key{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin-bottom:6px}
+  .key .mono{color:var(--amber)}
   .eq{display:flex;flex-direction:column;gap:2px;margin-bottom:12px}
   .eq .mono{color:var(--amber)}
   .eq .ex{color:var(--mid);font-size:12.5px}
@@ -301,18 +303,25 @@
         <div class="tag">Level and gradient calculator</div>
       </div>
       <div class="p-text">
-        <p>SloApp began on a public realm project that required 190 levels to be checked. Each one involved the same sequence: calculating the fall between two spot levels, converting it to a gradient, classifying the result and checking whether the run required a landing. Done manually or in a spreadsheet, the process is slow and prone to error, so I developed a tool to handle it.</p>
-        <p>The app links four values: start level, end level, horizontal distance and gradient. Entering any two calculates the others instantly. Lock controls determine which value adjusts when the end level changes, so either the distance or the gradient can be held fixed. Levels are entered in metres and dimensions in millimetres, consistent with drawing conventions.</p>
-        <p>Each result is plotted on a gradient scale and classified as a ramp, a gently sloped route or level. The app then checks the run against Irish access guidance, applying the flight limits for ramps between 1:12 and 1:20 and the 500 mm rise rule between 1:20 and 1:50. A 12 m run at 1:20, for example, exceeds the 10 m maximum flight and requires one intermediate landing.</p>
-        <p>The logic, compliance rules and interface were developed over fifteen iterations, with the code written using Claude. SloApp is now used by landscape architects and urban designers on live projects and runs as an installable app on site.</p>
+        <p>SloApp started on a public realm project where I had 190 levels to check. Every one followed the same steps: find the fall between two spot levels, turn it into a gradient, decide whether the route is level, gently sloped or a ramp, and check whether it needs a landing. Doing this by hand or in a spreadsheet is slow and easy to get wrong, so I built a tool to do it.</p>
+        <p>The app works with four linked values: start level, end level, horizontal distance and gradient. Enter any two and it calculates the rest straight away. When the end level changes, you can lock either the distance or the gradient and let the other one adjust. Levels are in metres and dimensions in millimetres, the same as on the drawings.</p>
+        <p>Every result is placed on a gradient scale and classified. The app then checks the route against the ramp and landing requirements of Part M of the Irish Building Regulations and shows how many intermediate landings are needed.</p>
+        <p>Accessibility is where I start on every design, so the tool is built around compliant access routes. I developed the logic, the rules and the interface myself, with the code written using Claude. It is now used by landscape architects and urban designers on live projects, and I use it on site as an app on my phone.</p>
         <dl class="specs">
           <dt>Solves</dt><dd>Any two values in, the rest out</dd>
-          <dt>Maths</dt><dd>
-            <div class="eq"><span class="mono">&Delta;h = |end &minus; start| &times; 1000</span><span>Level difference in mm. Ignore the sign, a fall and a rise count the same.</span><span class="ex">8.300 &minus; 7.700 = 0.600 m = 600 mm</span></div>
-            <div class="eq"><span class="mono">n = d &divide; &Delta;h</span><span>Distance divided by level difference gives the n in 1:n.</span><span class="ex">12000 &divide; 600 = 1:20</span></div>
-            <div class="eq"><span class="mono">% = 100 &divide; n</span><span>The same slope as a percentage.</span><span class="ex">100 &divide; 20 = 5%</span></div>
+          <dt>Key</dt><dd>
+            <div class="key"><span class="mono">start, end</span><span>Start and end levels, in metres</span>
+            <span class="mono">&Delta;h</span><span>Level difference, in millimetres</span>
+            <span class="mono">d</span><span>Horizontal distance, in millimetres</span>
+            <span class="mono">n</span><span>Gradient, written as 1:n</span>
+            <span class="mono">%</span><span>Gradient as a percentage</span></div>
           </dd>
-          <dt>Checks</dt><dd>Gradient band, flight length, landings needed</dd>
+          <dt>Maths</dt><dd>
+            <div class="eq"><span class="mono">&Delta;h = |end &minus; start| &times; 1000</span><span>The difference between the two levels, converted to millimetres. A fall and a rise are treated the same.</span><span class="ex">8.300 &minus; 7.700 = 0.600 m = 600 mm</span></div>
+            <div class="eq"><span class="mono">n = d &divide; &Delta;h</span><span>The gradient is the distance divided by the level difference.</span><span class="ex">12000 &divide; 600 = 20, so 1:20</span></div>
+            <div class="eq"><span class="mono">% = 100 &divide; n</span><span>The same gradient as a percentage.</span><span class="ex">100 &divide; 20 = 5%</span></div>
+          </dd>
+          <dt>Checks</dt><dd>Gradient band, ramp flights and intermediate landings, to Part M</dd>
           <dt>Units</dt><dd>Levels in m, dimensions in mm</dd>
           <dt>Runs</dt><dd>In the browser, installable on a phone</dd>
         </dl>
@@ -322,7 +331,7 @@
       <figure class="w2"><div class="shot"><img loading="lazy" decoding="async" src="img/sloapp-full.jpg" alt="The full SloApp screen: inputs, gradient scale and landing check"></div><figcaption>The whole tool, one screen</figcaption></figure>
       <div class="w4 stack">
         <figure><div class="shot"><img loading="lazy" decoding="async" src="img/sloapp-inputs.jpg" alt="SloApp inputs: start level, end level, distance, gradient and level difference with lock toggles"></div><figcaption>01 Put in any two values and it solves the rest</figcaption></figure>
-        <figure><div class="shot"><img loading="lazy" decoding="async" src="img/sloapp-landing.jpg" alt="Gradient scale and landing check: intermediate landing required at 1:20 over 12 m"></div><figcaption>02 Gradient scale and landing check</figcaption></figure>
+        <figure><div class="shot"><img loading="lazy" decoding="async" src="img/sloapp-landing.jpg" alt="Gradient scale and landing check showing an intermediate landing is required"></div><figcaption>02 Gradient scale and landing check</figcaption></figure>
       </div>
     </div>
   </section>
