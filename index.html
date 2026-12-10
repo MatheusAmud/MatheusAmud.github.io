@@ -58,6 +58,7 @@
   .gallery figcaption{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-top:8px}
   .w6{grid-column:span 6}.w4{grid-column:span 4}.w3{grid-column:span 3}.w2{grid-column:span 2}
   .bw img{filter:grayscale(1)}
+  .tall img{aspect-ratio:3/4;object-fit:cover}
   .ph{aspect-ratio:4/3;background:var(--soft);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;color:var(--mid);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
 
   .about{padding-top:88px;padding-bottom:88px;display:grid;grid-template-columns:1fr 1.3fr;gap:48px}
@@ -97,8 +98,8 @@
   </section>
 
   <section class="wrap index" id="work" aria-label="Projects">
-    <a class="card" href="#hug"><div class="thumb"><div class="ph">Photo to add</div></div><div class="lbl"><span>01 HUG</span><span>Light</span></div></a>
-    <a class="card" href="#torch"><div class="thumb"><div class="ph">Photo to add</div></div><div class="lbl"><span>02 Torch</span><span>Light</span></div></a>
+    <a class="card" href="#hug"><div class="thumb"><img src="img/hug-front.jpg" alt="HUG light switched on, wrapped in a rattan helix"></div><div class="lbl"><span>01 HUG</span><span>Light</span></div></a>
+    <a class="card" href="#torch"><div class="thumb"><img src="img/torch-plant.jpg" alt="Torch light switched on in front of a plant"></div><div class="lbl"><span>02 Torch</span><span>Light</span></div></a>
     <a class="card" href="#urban-timber"><div class="thumb"><img src="img/stools-pair.jpg" alt="Two timber slice stools on hairpin legs"></div><div class="lbl"><span>03 Urban Timber</span><span>Furniture</span></div></a>
     <a class="card" href="#hydro"><div class="thumb"><div class="ph">Photo to add</div></div><div class="lbl"><span>04 Hydroponic Tower</span><span>Product</span></div></a>
     <a class="card" href="#sloapp"><div class="thumb"><div class="ph">Screenshot to add</div></div><div class="lbl"><span>05 SloApp</span><span>Tool</span></div></a>
@@ -124,8 +125,9 @@
       </div>
     </div>
     <div class="gallery">
-      <div class="w4"><div class="ph">Main photo</div></div>
-      <div class="w2"><div class="ph">Detail</div></div>
+      <figure class="w2 tall"><img src="img/hug-front.jpg" alt="HUG switched on, printed modules wrapped in a rattan helix"><figcaption>Switched on</figcaption></figure>
+      <figure class="w2 tall"><img src="img/hug-window.jpg" alt="HUG from a lower angle, the helix crossing the bamboo verticals"><figcaption>The helix</figcaption></figure>
+      <figure class="w2 tall"><img src="img/hug-desk.jpg" alt="HUG on the desk next to Torch"><figcaption>On the desk, next to Torch</figcaption></figure>
     </div>
   </section>
 
@@ -146,8 +148,15 @@
       </div>
     </div>
     <div class="gallery">
-      <div class="w3"><div class="ph">Prototype photo</div></div>
-      <div class="w3"><div class="ph">Lit photo</div></div>
+      <figure class="w2 tall"><img src="img/torch-plant.jpg" alt="Torch switched on in front of a peace lily"><figcaption>Second prototype</figcaption></figure>
+      <figure class="w2 tall"><img src="img/torch-lit.jpg" alt="Torch from the front, light through the printed shell"><figcaption>Light through the shell</figcaption></figure>
+      <figure class="w2 tall"><img src="img/torch-side.jpg" alt="Torch from the side, the two shells and the sticks"><figcaption>Two shells</figcaption></figure>
+      <figure class="w3 tall"><img src="img/torch-detail.jpg" alt="Close up of the sticks against the glowing shell"><figcaption>Detail</figcaption></figure>
+      <figure class="w3 tall"><img src="img/torch-top.jpg" alt="Looking into the top of the shell"><figcaption>Detail</figcaption></figure>
+      <figure class="w3 tall"><img src="img/torch-sketch.jpg" alt="Red pen sketch of Torch split into three sections on a base"><figcaption>01 Sketch</figcaption></figure>
+      <figure class="w3 tall"><img src="img/torch-print.jpg" alt="A Torch section printing on a Bambu Lab printer"><figcaption>02 Printing</figcaption></figure>
+      <figure class="w3 tall"><img src="img/torch-first.jpg" alt="First small Torch prototype on a wire stand, switched on"><figcaption>03 First prototype</figcaption></figure>
+      <figure class="w3 tall"><img src="img/torch-scale.jpg" alt="Second prototype held next to the smaller first one"><figcaption>04 Scaling up</figcaption></figure>
     </div>
   </section>
 
