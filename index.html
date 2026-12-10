@@ -271,26 +271,25 @@
       <div>
         <div class="num">Product, in development</div>
         <h2>Hydroponic Tower</h2>
-        <div class="tag">Indoor growing tower, in progress</div>
+        <div class="tag">Indoor growing tower, work in progress</div>
       </div>
       <div class="p-text">
-        <p>A modular hydroponic tower for growing herbs and leafy greens indoors. Sections of 100 mm PVC pipe are joined by 3D printed crown modules that hold the plants, and the system sits on its own water reservoir.</p>
-        <p>The first crown module has been printed and tested. The remaining components are currently in design and production.</p>
+        <p>A modular hydroponic tower for growing herbs and leafy greens indoors. Sections of 100 mm PVC pipe are joined by 3D printed crown modules that hold the plants, and the tower sits on a 10 litre reservoir.</p>
+        <p>The final parts will be printed in black PETG. An opaque, dark material keeps light away from the nutrient solution, which prevents algae from growing inside the tower. PETG also absorbs far less water than PLA, so it holds up better in constant contact with water.</p>
+        <p>This is a work in progress. The first crown module was printed in grey as a test piece, and the remaining components are being modelled.</p>
         <dl class="specs">
           <dt>Body</dt><dd>100 mm PVC pipe sections</dd>
-          <dt>Modules</dt><dd>Tri lobed crowns, printed in PETG</dd>
+          <dt>Modules</dt><dd>Tri lobed crowns, black PETG</dd>
           <dt>Base</dt><dd>10 L reservoir</dd>
+          <dt>Status</dt><dd>Work in progress</dd>
         </dl>
       </div>
     </div>
     <div class="gallery">
-      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/hydro-crown.jpg" alt="The printed crown module from the side"><figcaption>Crown module, printed</figcaption></figure>
       <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/hydro-model-tower.jpg" alt="3D model of the full tower with crowns at three levels and the reservoir below"><figcaption>The full tower, 3D model</figcaption></figure>
-      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-top.jpg" alt="The crown module from above, three lobes around the pipe"><figcaption>From above</figcaption></figure>
-      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-angle.jpg" alt="The crown module at an angle showing the openings into the pipe"><figcaption>Openings into the pipe</figcaption></figure>
-      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-hand.jpg" alt="Holding the crown module to show its size"><figcaption>In the hand</figcaption></figure>
-      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-model.jpg" alt="The crown module modelled in 3ds Max"><figcaption>01 Modelled in 3ds Max</figcaption></figure>
-      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-print.jpg" alt="The crown printing on a Bambu Lab printer with tree supports"><figcaption>02 Printing</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-model.jpg" alt="The crown module modelled in 3ds Max"><figcaption>Crown module, 3D model</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-print.jpg" alt="The test crown printing on a Bambu Lab printer"><figcaption>Printing the test crown</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/hydro-crown.jpg" alt="The printed test crown from the side"><figcaption>Test crown, printed in grey</figcaption></figure>
     </div>
   </section>
 
@@ -306,7 +305,7 @@
         <p>SloApp started on a public realm project where I had 190 levels to check. Every one followed the same steps: find the fall between two spot levels, turn it into a gradient, decide whether the route is level, gently sloped or a ramp, and check whether it needs a landing. Doing this by hand or in a spreadsheet is slow and easy to get wrong, so I built a tool to do it.</p>
         <p>The app works with four linked values: start level, end level, horizontal distance and gradient. Enter any two and it calculates the rest straight away. When the end level changes, you can lock either the distance or the gradient and let the other one adjust. Levels are in metres and dimensions in millimetres, the same as on the drawings.</p>
         <p>Every result is placed on a gradient scale and classified. The app then checks the route against the ramp and landing requirements of Part M of the Irish Building Regulations and shows how many intermediate landings are needed.</p>
-        <p>Accessibility is where I start on every design, so the tool is built around compliant access routes. I developed the logic, the rules and the interface myself, with the code written using Claude. It is now used by landscape architects and urban designers on live projects, and I use it on site as an app on my phone.</p>
+        <p>Accessibility is where I start on every design, so the tool is built around compliant access routes. I developed the logic, the rules and the interface, with the code written using Claude. It runs in the browser and can be installed on a phone for use on site.</p>
         <dl class="specs">
           <dt>Solves</dt><dd>Any two values in, the rest out</dd>
           <dt>Key</dt><dd>
