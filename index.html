@@ -86,8 +86,12 @@
     .p-head,.about,.hero{grid-template-columns:1fr;gap:20px}
     .hero-about{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:28px}
     .project,.about{padding-top:64px;padding-bottom:64px}
-    .w4,.w3{grid-column:span 6}
-    .w2{grid-column:span 3}
+    .w4{grid-column:span 6}
+    .w3,.w2{grid-column:span 3}
+    .index{grid-template-columns:1fr 1fr;gap:18px 14px}
+    .card .lbl{flex-direction:column;gap:2px;font-size:11px}
+    .gallery{gap:10px}
+    .stack{grid-column:span 6}
   }
 </style>
 </head>
@@ -125,13 +129,13 @@
   </section>
 
   <section class="wrap index" id="work" aria-label="Projects">
-    <a class="card" href="#hug"><div class="thumb"><img src="img/hug-front.jpg" alt="HUG light switched on, wrapped in a rattan helix"></div><div class="lbl"><span>01 HUG</span><span>Light</span></div></a>
-    <a class="card" href="#torch"><div class="thumb"><img src="img/torch-plant.jpg" alt="Torch light switched on in front of a plant"></div><div class="lbl"><span>02 Torch</span><span>Light</span></div></a>
-    <a class="card" href="#swordfish"><div class="thumb"><img src="img/swordfish.jpg" alt="Swordfish wall light switched on"></div><div class="lbl"><span>03 Swordfish</span><span>Light</span></div></a>
-    <a class="card" href="#urban-timber"><div class="thumb"><img src="img/stools-pair.jpg" alt="Two timber slice stools on hairpin legs"></div><div class="lbl"><span>04 Urban Timber</span><span>Furniture</span></div></a>
-    <a class="card" href="#hydro"><div class="thumb"><img src="img/hydro-crown.jpg" alt="Printed crown module for the hydroponic tower"></div><div class="lbl"><span>05 Hydroponic Tower</span><span>Product</span></div></a>
-    <a class="card" href="#sloapp"><div class="thumb"><img src="img/sloapp-landing.jpg" alt="SloApp gradient scale and landing check"></div><div class="lbl"><span>06 SloApp</span><span>Tool</span></div></a>
-    <a class="card" href="#ddr"><div class="thumb"><img src="img/ddr-wheel.jpg" alt="Dodgy Dublin Redemption: a bike wheel locked to a pole outside a pub at night"></div><div class="lbl"><span>07 Dodgy Dublin</span><span>Game</span></div></a>
+    <a class="card" href="#hug"><div class="thumb"><img loading="lazy" decoding="async" src="img/hug-front.jpg" alt="HUG light switched on, wrapped in a rattan helix"></div><div class="lbl"><span>01 HUG</span><span>Light</span></div></a>
+    <a class="card" href="#torch"><div class="thumb"><img loading="lazy" decoding="async" src="img/torch-plant.jpg" alt="Torch light switched on in front of a plant"></div><div class="lbl"><span>02 Torch</span><span>Light</span></div></a>
+    <a class="card" href="#swordfish"><div class="thumb"><img loading="lazy" decoding="async" src="img/swordfish.jpg" alt="Swordfish wall light switched on"></div><div class="lbl"><span>03 Swordfish</span><span>Light</span></div></a>
+    <a class="card" href="#urban-timber"><div class="thumb"><img loading="lazy" decoding="async" src="img/stools-pair.jpg" alt="Two timber slice stools on hairpin legs"></div><div class="lbl"><span>04 Urban Timber</span><span>Furniture</span></div></a>
+    <a class="card" href="#hydro"><div class="thumb"><img loading="lazy" decoding="async" src="img/hydro-crown.jpg" alt="Printed crown module for the hydroponic tower"></div><div class="lbl"><span>05 Hydroponic Tower</span><span>Product</span></div></a>
+    <a class="card" href="#sloapp"><div class="thumb"><img loading="lazy" decoding="async" src="img/sloapp-landing.jpg" alt="SloApp gradient scale and landing check"></div><div class="lbl"><span>06 SloApp</span><span>Tool</span></div></a>
+    <a class="card" href="#ddr"><div class="thumb"><img loading="lazy" decoding="async" src="img/ddr-wheel.jpg" alt="Dodgy Dublin Redemption: a bike wheel locked to a pole outside a pub at night"></div><div class="lbl"><span>07 Dodgy Dublin</span><span>Game</span></div></a>
   </section>
 
   <!-- 01 HUG -->
@@ -153,11 +157,11 @@
       </div>
     </div>
     <div class="gallery">
-      <figure class="w2 tall"><img src="img/hug-front.jpg" alt="HUG switched on, printed modules wrapped in a rattan helix"><figcaption>Switched on</figcaption></figure>
-      <figure class="w2 tall"><img src="img/hug-zoom.jpg" alt="Close up of the rattan helix wrapping the lit modules"><figcaption>Detail / the helix</figcaption></figure>
-      <figure class="w2 tall"><img src="img/hug-desk.jpg" alt="HUG on the desk next to Torch"><figcaption>On the desk, next to Torch</figcaption></figure>
-      <figure class="w3"><img src="img/hug-node.jpg" alt="Close up where the rattan helix crosses the bamboo verticals"><figcaption>A / Node. Rattan helix over the bamboo verticals</figcaption></figure>
-      <figure class="w3"><img src="img/hug-joint.jpg" alt="Close up of light escaping between two printed modules"><figcaption>B / Joint. Light escaping between two modules</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/hug-front.jpg" alt="HUG switched on, printed modules wrapped in a rattan helix"><figcaption>Switched on</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/hug-zoom.jpg" alt="Close up of the rattan helix wrapping the lit modules"><figcaption>Detail / the helix</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/hug-desk.jpg" alt="HUG on the desk next to Torch"><figcaption>On the desk, next to Torch</figcaption></figure>
+      <figure class="w3"><img loading="lazy" decoding="async" src="img/hug-node.jpg" alt="Close up where the rattan helix crosses the bamboo verticals"><figcaption>A / Node. Rattan helix over the bamboo verticals</figcaption></figure>
+      <figure class="w3"><img loading="lazy" decoding="async" src="img/hug-joint.jpg" alt="Close up of light escaping between two printed modules"><figcaption>B / Joint. Light escaping between two modules</figcaption></figure>
     </div>
   </section>
 
@@ -179,23 +183,23 @@
       </div>
     </div>
     <div class="gallery">
-      <figure class="w4 tall"><img src="img/lamps-family.jpg" alt="Torch in blue PETG and white PLA, next to HUG, all switched on at dusk"><figcaption>Blue PETG and white PLA, with HUG</figcaption></figure>
-      <figure class="w2 tall"><img src="img/torch-plant.jpg" alt="Torch switched on in front of a peace lily"><figcaption>Second prototype</figcaption></figure>
-      <figure class="w2 tall"><img src="img/torch-lit.jpg" alt="Torch from the front, light through the printed shell"><figcaption>Light through the shell</figcaption></figure>
-      <figure class="w2 tall"><img src="img/torch-side.jpg" alt="Torch from the side, the two shells and the sticks"><figcaption>Two shells</figcaption></figure>
-      <figure class="w2 tall"><img src="img/lamps-family-2.jpg" alt="The blue PETG Torch lit, against a window"><figcaption>Blue transparent PETG</figcaption></figure>
-      <figure class="w3 tall"><img src="img/torch-detail.jpg" alt="Close up of the sticks against the glowing shell"><figcaption>Detail</figcaption></figure>
-      <figure class="w3 tall"><img src="img/torch-top.jpg" alt="Looking into the top of the shell"><figcaption>Detail</figcaption></figure>
-      <figure class="w2 tall"><img src="img/torch-sketch.jpg" alt="Red pen sketch of Torch split into three sections on a base"><figcaption>01 Sketch</figcaption></figure>
-      <figure class="w2 tall"><img src="img/torch-model.jpg" alt="Wireframe of the Torch shells in 3ds Max, split into sections"><figcaption>02 3D model</figcaption></figure>
-      <figure class="w2 tall"><img src="img/torch-print.jpg" alt="A Torch section printing on a Bambu Lab printer"><figcaption>03 Printing</figcaption></figure>
-      <figure class="w3 tall"><img src="img/torch-first.jpg" alt="First small Torch prototype on a wire stand, switched on"><figcaption>04 First prototype</figcaption></figure>
-      <figure class="w3 tall"><img src="img/torch-scale.jpg" alt="Second prototype held next to the smaller first one"><figcaption>05 Scaling up</figcaption></figure>
-      <figure class="w2 tall"><img src="img/torch-xl-print.jpg" alt="A full scale Torch section printing in translucent amber PLA"><figcaption>06 Full scale, printing</figcaption></figure>
-      <figure class="w2 tall"><img src="img/torch-xl-print-top.jpg" alt="Looking down into a full scale section on the print bed"><figcaption>From above</figcaption></figure>
-      <figure class="w2 tall"><img src="img/torch-xl-surface.jpg" alt="Close up of the printed surface texture"><figcaption>Surface</figcaption></figure>
-      <figure class="w3 tall"><img src="img/torch-xl-sections.jpg" alt="Full scale shell sections laid out side by side"><figcaption>07 Sections, dry fitted</figcaption></figure>
-      <figure class="w3 tall"><img src="img/torch-xl-inspect.jpg" alt="Matheus holding up a full scale shell section to check it"><figcaption>08 Checking each piece</figcaption></figure>
+      <figure class="w4 tall"><img loading="lazy" decoding="async" src="img/lamps-family.jpg" alt="Torch in blue PETG and white PLA, next to HUG, all switched on at dusk"><figcaption>Blue PETG and white PLA, with HUG</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-plant.jpg" alt="Torch switched on in front of a peace lily"><figcaption>Second prototype</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-lit.jpg" alt="Torch from the front, light through the printed shell"><figcaption>Light through the shell</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-side.jpg" alt="Torch from the side, the two shells and the sticks"><figcaption>Two shells</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/lamps-family-2.jpg" alt="The blue PETG Torch lit, against a window"><figcaption>Blue transparent PETG</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-detail.jpg" alt="Close up of the sticks against the glowing shell"><figcaption>Detail</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-top.jpg" alt="Looking into the top of the shell"><figcaption>Detail</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-sketch.jpg" alt="Red pen sketch of Torch split into three sections on a base"><figcaption>01 Sketch</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-model.jpg" alt="Wireframe of the Torch shells in 3ds Max, split into sections"><figcaption>02 3D model</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-print.jpg" alt="A Torch section printing on a Bambu Lab printer"><figcaption>03 Printing</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-first.jpg" alt="First small Torch prototype on a wire stand, switched on"><figcaption>04 First prototype</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-scale.jpg" alt="Second prototype held next to the smaller first one"><figcaption>05 Scaling up</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-xl-print.jpg" alt="A full scale Torch section printing in translucent amber PLA"><figcaption>06 Full scale, printing</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-xl-print-top.jpg" alt="Looking down into a full scale section on the print bed"><figcaption>From above</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/torch-xl-surface.jpg" alt="Close up of the printed surface texture"><figcaption>Surface</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-xl-sections.jpg" alt="Full scale shell sections laid out side by side"><figcaption>07 Sections, dry fitted</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/torch-xl-inspect.jpg" alt="Matheus holding up a full scale shell section to check it"><figcaption>08 Checking each piece</figcaption></figure>
     </div>
   </section>
 
@@ -217,10 +221,10 @@
       </div>
     </div>
     <div class="gallery">
-      <figure class="w6"><img src="img/swordfish.jpg" alt="The swordfish wall light switched on, sticks and shadows on a white wall"><figcaption>Switched on</figcaption></figure>
-      <figure class="w2 tall"><img src="img/swordfish-head.jpg" alt="Close up of the head, printed ribs and rattan"><figcaption>Head</figcaption></figure>
-      <figure class="w2 tall"><img src="img/swordfish-body.jpg" alt="Close up of the body, ribs crossing the sticks"><figcaption>Body</figcaption></figure>
-      <figure class="w2 tall"><img src="img/swordfish-tail.jpg" alt="Close up of the tail, loose rattan and lights"><figcaption>Tail</figcaption></figure>
+      <figure class="w6"><img loading="lazy" decoding="async" src="img/swordfish.jpg" alt="The swordfish wall light switched on, sticks and shadows on a white wall"><figcaption>Switched on</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/swordfish-head.jpg" alt="Close up of the head, printed ribs and rattan"><figcaption>Head</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/swordfish-body.jpg" alt="Close up of the body, ribs crossing the sticks"><figcaption>Body</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/swordfish-tail.jpg" alt="Close up of the tail, loose rattan and lights"><figcaption>Tail</figcaption></figure>
     </div>
   </section>
 
@@ -243,13 +247,13 @@
       </div>
     </div>
     <div class="gallery">
-      <figure class="w4"><img src="img/stools-pair.jpg" alt="Two timber slice stools with black hairpin legs in a living room"><figcaption>The outcome / two unique stools</figcaption></figure>
-      <figure class="w2"><img src="img/stools-form.jpg" alt="Looking down on the two stool tops" style="aspect-ratio:382/692;object-fit:cover"><figcaption>Form</figcaption></figure>
-      <figure class="w6"><img src="img/stools-edge.jpg" alt="Close up of the natural bark edge and grain"><figcaption>Natural edge and grain</figcaption></figure>
-      <figure class="w3 bw"><img src="img/stools-found.jpg" alt="Holding the two slices after sanding, wearing a dust mask"><figcaption>01 Sanding process, 2.5 hours</figcaption></figure>
-      <figure class="w3 bw"><img src="img/stools-fixing.jpg" alt="Drilling the slices to fit fixings and brackets"><figcaption>02 Drilling to install fixings and reinforcement brackets</figcaption></figure>
-      <figure class="w3 bw"><img src="img/stools-finishing.jpg" alt="Applying beeswax and orange oil to a slice"><figcaption>03 Beeswax and orange oil application</figcaption></figure>
-      <figure class="w3 bw"><img src="img/stools-scale.jpg" alt="Sitting on a finished stool to show scale"><figcaption>04 Function, scale and a happy face</figcaption></figure>
+      <figure class="w4"><img loading="lazy" decoding="async" src="img/stools-pair.jpg" alt="Two timber slice stools with black hairpin legs in a living room"><figcaption>The outcome / two unique stools</figcaption></figure>
+      <figure class="w2"><img loading="lazy" decoding="async" src="img/stools-form.jpg" alt="Looking down on the two stool tops" style="aspect-ratio:382/692;object-fit:cover"><figcaption>Form</figcaption></figure>
+      <figure class="w6"><img loading="lazy" decoding="async" src="img/stools-edge.jpg" alt="Close up of the natural bark edge and grain"><figcaption>Natural edge and grain</figcaption></figure>
+      <figure class="w3 bw"><img loading="lazy" decoding="async" src="img/stools-found.jpg" alt="Holding the two slices after sanding, wearing a dust mask"><figcaption>01 Sanding process, 2.5 hours</figcaption></figure>
+      <figure class="w3 bw"><img loading="lazy" decoding="async" src="img/stools-fixing.jpg" alt="Drilling the slices to fit fixings and brackets"><figcaption>02 Drilling to install fixings and reinforcement brackets</figcaption></figure>
+      <figure class="w3 bw"><img loading="lazy" decoding="async" src="img/stools-finishing.jpg" alt="Applying beeswax and orange oil to a slice"><figcaption>03 Beeswax and orange oil application</figcaption></figure>
+      <figure class="w3 bw"><img loading="lazy" decoding="async" src="img/stools-scale.jpg" alt="Sitting on a finished stool to show scale"><figcaption>04 Function, scale and a happy face</figcaption></figure>
     </div>
   </section>
 
@@ -272,13 +276,13 @@
       </div>
     </div>
     <div class="gallery">
-      <figure class="w3 tall"><img src="img/hydro-crown.jpg" alt="The printed crown module from the side"><figcaption>Crown module, printed</figcaption></figure>
-      <figure class="w3 tall"><img src="img/hydro-model-tower.jpg" alt="3D model of the full tower with crowns at three levels and the reservoir below"><figcaption>The full tower, 3D model</figcaption></figure>
-      <figure class="w2 tall"><img src="img/hydro-crown-top.jpg" alt="The crown module from above, three lobes around the pipe"><figcaption>From above</figcaption></figure>
-      <figure class="w2 tall"><img src="img/hydro-crown-angle.jpg" alt="The crown module at an angle showing the openings into the pipe"><figcaption>Openings into the pipe</figcaption></figure>
-      <figure class="w2 tall"><img src="img/hydro-crown-hand.jpg" alt="Holding the crown module to show its size"><figcaption>In the hand</figcaption></figure>
-      <figure class="w3 tall"><img src="img/hydro-crown-model.jpg" alt="The crown module modelled in 3ds Max"><figcaption>01 Modelled in 3ds Max</figcaption></figure>
-      <figure class="w3 tall"><img src="img/hydro-crown-print.jpg" alt="The crown printing on a Bambu Lab printer with tree supports"><figcaption>02 Printing</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/hydro-crown.jpg" alt="The printed crown module from the side"><figcaption>Crown module, printed</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/hydro-model-tower.jpg" alt="3D model of the full tower with crowns at three levels and the reservoir below"><figcaption>The full tower, 3D model</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-top.jpg" alt="The crown module from above, three lobes around the pipe"><figcaption>From above</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-angle.jpg" alt="The crown module at an angle showing the openings into the pipe"><figcaption>Openings into the pipe</figcaption></figure>
+      <figure class="w2 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-hand.jpg" alt="Holding the crown module to show its size"><figcaption>In the hand</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-model.jpg" alt="The crown module modelled in 3ds Max"><figcaption>01 Modelled in 3ds Max</figcaption></figure>
+      <figure class="w3 tall"><img loading="lazy" decoding="async" src="img/hydro-crown-print.jpg" alt="The crown printing on a Bambu Lab printer with tree supports"><figcaption>02 Printing</figcaption></figure>
     </div>
   </section>
 
@@ -305,10 +309,10 @@
       </div>
     </div>
     <div class="gallery">
-      <figure class="w2"><div class="shot"><img src="img/sloapp-full.jpg" alt="The full SloApp screen: inputs, gradient scale and landing check"></div><figcaption>The whole tool, one screen</figcaption></figure>
+      <figure class="w2"><div class="shot"><img loading="lazy" decoding="async" src="img/sloapp-full.jpg" alt="The full SloApp screen: inputs, gradient scale and landing check"></div><figcaption>The whole tool, one screen</figcaption></figure>
       <div class="w4 stack">
-        <figure><div class="shot"><img src="img/sloapp-inputs.jpg" alt="SloApp inputs: start level, end level, distance, gradient and level difference with lock toggles"></div><figcaption>01 Inputs / any two values solve the rest</figcaption></figure>
-        <figure><div class="shot"><img src="img/sloapp-landing.jpg" alt="Gradient scale and landing check: intermediate landing required at 1:20 over 12 m"></div><figcaption>02 Compliance / gradient band and landing check</figcaption></figure>
+        <figure><div class="shot"><img loading="lazy" decoding="async" src="img/sloapp-inputs.jpg" alt="SloApp inputs: start level, end level, distance, gradient and level difference with lock toggles"></div><figcaption>01 Inputs / any two values solve the rest</figcaption></figure>
+        <figure><div class="shot"><img loading="lazy" decoding="async" src="img/sloapp-landing.jpg" alt="Gradient scale and landing check: intermediate landing required at 1:20 over 12 m"></div><figcaption>02 Compliance / gradient band and landing check</figcaption></figure>
       </div>
     </div>
   </section>
@@ -334,9 +338,9 @@
       </div>
     </div>
     <div class="gallery">
-      <figure class="w6"><img src="img/ddr-wheel.jpg" alt="Two friends outside a shop at night, a lone bike wheel locked to a pole: Is that your bike? Just the wheel left, buddy."><figcaption>Night out / what's left of the bike from stage one</figcaption></figure>
-      <figure class="w3"><img src="img/ddr-queue.jpg" alt="A queue outside a pizza place in the city centre, someone standing on another's head"><figcaption>City centre / the queue for a slice</figcaption></figure>
-      <figure class="w3"><img src="img/ddr-bouncer.jpg" alt="A bouncer asks how many drinks you've had, with two answers to pick from"><figcaption>Night out / the bouncer question</figcaption></figure>
+      <figure class="w6"><img loading="lazy" decoding="async" src="img/ddr-wheel.jpg" alt="Two friends outside a shop at night, a lone bike wheel locked to a pole: Is that your bike? Just the wheel left, buddy."><figcaption>Night out / what's left of the bike from stage one</figcaption></figure>
+      <figure class="w3"><img loading="lazy" decoding="async" src="img/ddr-queue.jpg" alt="A queue outside a pizza place in the city centre, someone standing on another's head"><figcaption>City centre / the queue for a slice</figcaption></figure>
+      <figure class="w3"><img loading="lazy" decoding="async" src="img/ddr-bouncer.jpg" alt="A bouncer asks how many drinks you've had, with two answers to pick from"><figcaption>Night out / the bouncer question</figcaption></figure>
     </div>
   </section>
 
