@@ -68,6 +68,12 @@
   .g img{width:100%;height:auto;display:block}
   .project{padding-top:120px;padding-bottom:120px}
   .p-head{margin-bottom:56px}
+  .jgal{display:flex;flex-direction:column;gap:28px}
+  .jrow{display:flex;gap:16px;align-items:flex-start}
+  .jrow>figure{flex:var(--r) 1 0;min-width:0;margin:0}
+  .jrow img{width:100%;height:auto;display:block;background:var(--soft)}
+  .jrow figcaption{font-size:13px;color:var(--mid);margin-top:8px;line-height:1.4}
+  .mbr{display:none}
   .bw img{filter:grayscale(1)}
   .tall img{aspect-ratio:3/4;object-fit:cover}
   .shot{background:var(--soft);padding:22px;display:flex;align-items:center;justify-content:center}
@@ -107,6 +113,10 @@
     .card .lbl{flex-direction:column;gap:2px;font-size:11px}
     .gallery{gap:10px}
     .stack{grid-column:span 6}
+    .jrow{flex-wrap:wrap;gap:10px}
+    .jgal{gap:20px}
+    .mbr{display:block;flex-basis:100%;height:0}
+    .jrow>figure.mh{flex:0 0 calc(50% - 5px)}
     .g{grid-template-columns:repeat(6,1fr);column-gap:10px;row-gap:10px}
     .g>figure,.g>.stack{grid-column:var(--mc,1/-1);grid-row:auto;margin-top:var(--mo,0);align-self:start}
     .project{padding-top:72px;padding-bottom:72px}
@@ -174,12 +184,19 @@
         </dl>
       </div>
     </div>
-    <div class="gallery g">
-      <figure class="" style="--c:1/6;--r:1/3;--o:0px;--a:start;--mc:1/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/hug-front.jpg" alt="HUG switched on, printed modules wrapped in a rattan helix"><figcaption>Switched on</figcaption></figure>
-      <figure class="" style="--c:7/11;--r:1;--o:96px;--a:start;--mc:1/4;--mo:0px"><img loading="lazy" decoding="async" src="img/hug-zoom.jpg" alt="Close up of the rattan helix wrapping the lit modules"><figcaption>The helix, close up</figcaption></figure>
-      <figure class="" style="--c:9/13;--r:2;--o:24px;--a:start;--mc:4/7;--mo:56px"><img loading="lazy" decoding="async" src="img/hug-desk.jpg" alt="HUG on the desk next to Torch"><figcaption>On the desk, next to Torch</figcaption></figure>
-      <figure class="" style="--c:1/7;--r:3;--o:-220px;--a:start;--mc:1/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/hug-node.jpg" alt="Close up where the rattan helix crosses the bamboo verticals"><figcaption>Node. Rattan helix over the bamboo verticals</figcaption></figure>
-      <figure class="" style="--c:8/13;--r:3;--o:120px;--a:start;--mc:2/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/hug-joint.jpg" alt="Close up of light escaping between two printed modules"><figcaption>Joint. Light escaping between two modules</figcaption></figure>
+    <div class="jgal">
+      <div class="jrow">
+        <figure style="--r:0.562"><img loading="lazy" decoding="async" src="img/hug-front.jpg" alt="HUG switched on, printed modules wrapped in a rattan helix" style="aspect-ratio:0.562"><figcaption>Switched on</figcaption></figure>
+        <figure style="--r:0.750"><img loading="lazy" decoding="async" src="img/hug-zoom.jpg" alt="Close up of the rattan helix wrapping the lit modules" style="aspect-ratio:0.750"><figcaption>The helix, close up</figcaption></figure>
+        <i class="mbr"></i>
+        <figure style="--r:0.750"><img loading="lazy" decoding="async" src="img/hug-desk.jpg" alt="HUG on the desk next to Torch" style="aspect-ratio:0.750"><figcaption>On the desk, next to Torch</figcaption></figure>
+        <figure style="--r:0.937"><img loading="lazy" decoding="async" src="img/hug-model.jpg" alt="3D model of HUG's printed modules" style="aspect-ratio:0.937"><figcaption>3D model</figcaption></figure>
+      </div>
+      <div class="jrow">
+        <figure style="--r:1.337"><img loading="lazy" decoding="async" src="img/hug-node.jpg" alt="Close up where the rattan helix crosses the bamboo verticals" style="aspect-ratio:1.337"><figcaption>Node. Rattan helix over the bamboo verticals</figcaption></figure>
+        <i class="mbr"></i>
+        <figure style="--r:1.337"><img loading="lazy" decoding="async" src="img/hug-joint.jpg" alt="Close up of light escaping between two printed modules" style="aspect-ratio:1.337"><figcaption>Joint. Light escaping between two modules</figcaption></figure>
+      </div>
     </div>
   </section>
 
@@ -201,17 +218,25 @@
         </dl>
       </div>
     </div>
-    <div class="gallery g">
-      <figure class="" style="--c:6/13;--r:1/3;--o:0px;--a:start;--mc:1/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/lamps-family.jpg" alt="Torch in blue PETG and white PLA, next to HUG, all switched on at dusk"><figcaption>Blue PETG and white PLA Torch, next to HUG</figcaption></figure>
-      <figure class="" style="--c:1/5;--r:1;--o:200px;--a:start;--mc:1/4;--mo:0px"><img loading="lazy" decoding="async" src="img/torch-plant.jpg" alt="Torch switched on in front of a peace lily"><figcaption>White PLA prototype</figcaption></figure>
-      <figure class="" style="--c:2/6;--r:2;--o:40px;--a:start;--mc:4/7;--mo:72px"><img loading="lazy" decoding="async" src="img/torch-blue-shells.jpg" alt="The two blue shells overlapping, light glowing between them"><figcaption>Blue PETG prototype</figcaption></figure>
-      <figure class="" style="--c:7/12;--r:2;--o:200px;--a:start;--mc:1/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/torch-detail.jpg" alt="Close up of the sticks against the glowing shell"><figcaption>Detail</figcaption></figure>
-      <figure class="" style="--c:1/4;--r:3;--o:0px;--a:start;--mc:1/4;--mo:0px"><img loading="lazy" decoding="async" src="img/torch-sketch.jpg" alt="Red pen sketch of Torch split into three sections on a base"><figcaption>Sketch</figcaption></figure>
-      <figure class="" style="--c:4/7;--r:3;--o:72px;--a:start;--mc:4/7;--mo:40px"><img loading="lazy" decoding="async" src="img/torch-model.jpg" alt="Wireframe of the Torch shells in 3ds Max, split into sections"><figcaption>3D model</figcaption></figure>
-      <figure class="" style="--c:7/10;--r:3;--o:144px;--a:start;--mc:1/4;--mo:0px"><img loading="lazy" decoding="async" src="img/torch-print.jpg" alt="A Torch section printing on a Bambu Lab printer"><figcaption>Printing</figcaption></figure>
-      <figure class="" style="--c:10/13;--r:3;--o:216px;--a:start;--mc:4/7;--mo:40px"><img loading="lazy" decoding="async" src="img/torch-first.jpg" alt="First small Torch prototype on a wire stand, switched on"><figcaption>First prototype</figcaption></figure>
-      <figure class="" style="--c:2/6;--r:4;--o:40px;--a:start;--mc:1/4;--mo:0px"><img loading="lazy" decoding="async" src="img/torch-xl-sections.jpg" alt="Full scale shell sections laid out side by side"><figcaption>Full scale sections</figcaption></figure>
-      <figure class="" style="--c:7/12;--r:4;--o:0px;--a:start;--mc:4/7;--mo:40px"><img loading="lazy" decoding="async" src="img/torch-xl-inspect.jpg" alt="Matheus holding up a full scale shell section to check it"><figcaption>Checking the full scale shells</figcaption></figure>
+    <div class="jgal">
+      <div class="jrow">
+        <figure style="--r:0.662"><img loading="lazy" decoding="async" src="img/lamps-family.jpg" alt="Torch in blue PETG and white PLA, next to HUG, all switched on at dusk" style="aspect-ratio:0.662"><figcaption>Blue PETG and white PLA Torch, next to HUG</figcaption></figure>
+        <i class="mbr"></i>
+        <figure style="--r:0.607"><img loading="lazy" decoding="async" src="img/torch-plant.jpg" alt="Torch switched on in front of a peace lily" style="aspect-ratio:0.607"><figcaption>White PLA prototype</figcaption></figure>
+        <figure style="--r:0.583"><img loading="lazy" decoding="async" src="img/torch-blue-shells.jpg" alt="The two blue shells overlapping, light glowing between them" style="aspect-ratio:0.583"><figcaption>Blue PETG prototype</figcaption></figure>
+      </div>
+      <div class="jrow">
+        <figure style="--r:0.750"><img loading="lazy" decoding="async" src="img/torch-sketch.jpg" alt="Red pen sketch of Torch split into three sections on a base" style="aspect-ratio:0.750"><figcaption>Sketch</figcaption></figure>
+        <figure style="--r:0.750"><img loading="lazy" decoding="async" src="img/torch-print.jpg" alt="A Torch section printing on a Bambu Lab printer" style="aspect-ratio:0.750"><figcaption>Printing</figcaption></figure>
+        <i class="mbr"></i>
+        <figure class="mh" style="--r:0.750"><img loading="lazy" decoding="async" src="img/torch-first.jpg" alt="First small Torch prototype on a wire stand, switched on" style="aspect-ratio:0.750"><figcaption>First prototype</figcaption></figure>
+      </div>
+      <div class="jrow">
+        <figure class="mh" style="--r:0.969"><img loading="lazy" decoding="async" src="img/torch-detail.jpg" alt="Close up of the sticks against the glowing shell" style="aspect-ratio:0.969"><figcaption>Prototype detail</figcaption></figure>
+        <i class="mbr"></i>
+        <figure style="--r:0.753"><img loading="lazy" decoding="async" src="img/torch-xl-sections.jpg" alt="Full scale shell sections laid out side by side" style="aspect-ratio:0.753"><figcaption>Full scale sections</figcaption></figure>
+        <figure style="--r:0.750"><img loading="lazy" decoding="async" src="img/torch-xl-inspect.jpg" alt="Matheus holding up a full scale shell section to check it" style="aspect-ratio:0.750"><figcaption>Checking the full scale shells</figcaption></figure>
+      </div>
     </div>
   </section>
 
@@ -232,11 +257,16 @@
         </dl>
       </div>
     </div>
-    <div class="gallery g">
-      <figure class="" style="--c:1/10;--r:1;--o:0px;--a:start;--mc:1/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/swordfish.jpg" alt="The swordfish wall light switched on, sticks and shadows on a white wall"><figcaption>Switched on</figcaption></figure>
-      <figure class="" style="--c:10/13;--r:1;--o:0px;--a:end;--mc:1/4;--mo:0px"><img loading="lazy" decoding="async" src="img/swordfish-head.jpg" alt="Close up of the head, printed ribs and rattan"><figcaption>Head</figcaption></figure>
-      <figure class="" style="--c:4/7;--r:2;--o:48px;--a:start;--mc:4/7;--mo:40px"><img loading="lazy" decoding="async" src="img/swordfish-body.jpg" alt="Close up of the body, ribs crossing the sticks"><figcaption>Body</figcaption></figure>
-      <figure class="" style="--c:8/11;--r:2;--o:140px;--a:start;--mc:2/5;--mo:0px"><img loading="lazy" decoding="async" src="img/swordfish-tail.jpg" alt="Close up of the tail, loose rattan and lights"><figcaption>Tail</figcaption></figure>
+    <div class="jgal">
+      <div class="jrow">
+        <figure style="--r:1.328"><img loading="lazy" decoding="async" src="img/swordfish.jpg" alt="The swordfish wall light switched on, sticks and shadows on a white wall" style="aspect-ratio:1.328"><figcaption>Switched on</figcaption></figure>
+        <i class="mbr"></i>
+        <figure class="mh" style="--r:0.753"><img loading="lazy" decoding="async" src="img/swordfish-head.jpg" alt="Close up of the head, printed ribs and rattan" style="aspect-ratio:0.753"><figcaption>Head</figcaption></figure>
+      </div>
+      <div class="jrow" style="max-width:calc(1.506 * 520px)">
+        <figure style="--r:0.753"><img loading="lazy" decoding="async" src="img/swordfish-body.jpg" alt="Close up of the body, ribs crossing the sticks" style="aspect-ratio:0.753"><figcaption>Body</figcaption></figure>
+        <figure style="--r:0.753"><img loading="lazy" decoding="async" src="img/swordfish-tail.jpg" alt="Close up of the tail, loose rattan and lights" style="aspect-ratio:0.753"><figcaption>Tail</figcaption></figure>
+      </div>
     </div>
   </section>
 
@@ -258,14 +288,20 @@
         </dl>
       </div>
     </div>
-    <div class="gallery g">
-      <figure class="" style="--c:4/13;--r:1;--o:0px;--a:start;--mc:1/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/stools-pair.jpg" alt="Two timber slice stools with black hairpin legs in a living room"><figcaption>The two stools</figcaption></figure>
-      <figure class="" style="--c:1/4;--r:1;--o:180px;--a:start;--mc:1/3;--mo:0px"><img loading="lazy" decoding="async" src="img/stools-form.jpg" alt="Looking down on the two stool tops"><figcaption>Form</figcaption></figure>
-      <figure class="" style="--c:2/9;--r:2;--o:56px;--a:start;--mc:3/-1;--mo:40px"><img loading="lazy" decoding="async" src="img/stools-edge.jpg" alt="Close up of the natural bark edge and grain"><figcaption>Natural edge and grain</figcaption></figure>
-      <figure class="bw" style="--c:9/13;--r:2;--o:200px;--a:start;--mc:1/4;--mo:0px"><img loading="lazy" decoding="async" src="img/stools-found.jpg" alt="Holding the two slices after sanding, wearing a dust mask"><figcaption>01 Sanding process, 2.5 hours</figcaption></figure>
-      <figure class="bw" style="--c:1/5;--r:3;--o:40px;--a:start;--mc:4/7;--mo:40px"><img loading="lazy" decoding="async" src="img/stools-fixing.jpg" alt="Drilling the slices to fit fixings and brackets"><figcaption>02 Drilling to install fixings and reinforcement brackets</figcaption></figure>
-      <figure class="bw" style="--c:5/10;--r:3;--o:160px;--a:start;--mc:1/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/stools-finishing.jpg" alt="Applying beeswax and orange oil to a slice"><figcaption>03 Beeswax and orange oil application</figcaption></figure>
-      <figure class="bw" style="--c:10/13;--r:3;--o:300px;--a:start;--mc:2/6;--mo:0px"><img loading="lazy" decoding="async" src="img/stools-scale.jpg" alt="Sitting on a finished stool to show scale"><figcaption>04 Function, scale and a happy face</figcaption></figure>
+    <div class="jgal">
+      <div class="jrow">
+        <figure style="--r:1.162"><img loading="lazy" decoding="async" src="img/stools-pair.jpg" alt="Two timber slice stools with black hairpin legs in a living room" style="aspect-ratio:1.162"><figcaption>The two stools</figcaption></figure>
+        <i class="mbr"></i>
+        <figure style="--r:0.552"><img loading="lazy" decoding="async" src="img/stools-form.jpg" alt="Looking down on the two stool tops" style="aspect-ratio:0.552"><figcaption>Form</figcaption></figure>
+        <figure style="--r:1.374"><img loading="lazy" decoding="async" src="img/stools-edge.jpg" alt="Close up of the natural bark edge and grain" style="aspect-ratio:1.374"><figcaption>Natural edge and grain</figcaption></figure>
+      </div>
+      <div class="jrow">
+        <figure class="bw" style="--r:0.750"><img loading="lazy" decoding="async" src="img/stools-found.jpg" alt="Holding the two slices after sanding, wearing a dust mask" style="aspect-ratio:0.750"><figcaption>01 Sanding process, 2.5 hours</figcaption></figure>
+        <figure class="bw" style="--r:0.750"><img loading="lazy" decoding="async" src="img/stools-fixing.jpg" alt="Drilling the slices to fit fixings and brackets" style="aspect-ratio:0.750"><figcaption>02 Drilling to install fixings and reinforcement brackets</figcaption></figure>
+        <i class="mbr"></i>
+        <figure class="bw" style="--r:1.333"><img loading="lazy" decoding="async" src="img/stools-finishing.jpg" alt="Applying beeswax and orange oil to a slice" style="aspect-ratio:1.333"><figcaption>03 Beeswax and orange oil application</figcaption></figure>
+        <figure class="bw" style="--r:0.750"><img loading="lazy" decoding="async" src="img/stools-scale.jpg" alt="Sitting on a finished stool to show scale" style="aspect-ratio:0.750"><figcaption>04 Function, scale and a happy face</figcaption></figure>
+      </div>
     </div>
   </section>
 
@@ -289,11 +325,14 @@
         </dl>
       </div>
     </div>
-    <div class="gallery g">
-      <figure class="" style="--c:1/6;--r:1/3;--o:0px;--a:start;--mc:1/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/hydro-model-tower.jpg" alt="3D model of the full tower with crowns at three levels and the reservoir below"><figcaption>The full tower, 3D model</figcaption></figure>
-      <figure class="" style="--c:7/11;--r:1;--o:48px;--a:start;--mc:1/4;--mo:0px"><img loading="lazy" decoding="async" src="img/hydro-crown-model.jpg" alt="The crown module modelled in 3ds Max"><figcaption>Crown module, 3D model</figcaption></figure>
-      <figure class="" style="--c:7/10;--r:2;--o:24px;--a:start;--mc:4/7;--mo:48px"><img loading="lazy" decoding="async" src="img/hydro-crown-print.jpg" alt="The test crown printing on a Bambu Lab printer"><figcaption>Printing the test crown</figcaption></figure>
-      <figure class="" style="--c:10/13;--r:2;--o:140px;--a:start;--mc:2/6;--mo:0px"><img loading="lazy" decoding="async" src="img/hydro-crown.jpg" alt="The printed test crown from the side"><figcaption>Test crown, printed in grey</figcaption></figure>
+    <div class="jgal">
+      <div class="jrow">
+        <figure style="--r:0.749"><img loading="lazy" decoding="async" src="img/hydro-model-tower.jpg" alt="3D model of the full tower with crowns at three levels and the reservoir below" style="aspect-ratio:0.749"><figcaption>The full tower, 3D model</figcaption></figure>
+        <figure style="--r:0.750"><img loading="lazy" decoding="async" src="img/hydro-crown-model.jpg" alt="The crown module modelled in 3ds Max" style="aspect-ratio:0.750"><figcaption>Crown module, 3D model</figcaption></figure>
+        <i class="mbr"></i>
+        <figure style="--r:0.753"><img loading="lazy" decoding="async" src="img/hydro-crown-print.jpg" alt="The test crown printing on a Bambu Lab printer" style="aspect-ratio:0.753"><figcaption>Printing the test crown</figcaption></figure>
+        <figure style="--r:0.753"><img loading="lazy" decoding="async" src="img/hydro-crown.jpg" alt="The printed test crown from the side" style="aspect-ratio:0.753"><figcaption>Test crown, printed in grey</figcaption></figure>
+      </div>
     </div>
   </section>
 
@@ -330,11 +369,12 @@
         </dl>
       </div>
     </div>
-    <div class="gallery g">
-      <figure style="--c:2/6;--r:1;--o:0px;--mc:2/6"><div class="shot"><img loading="lazy" decoding="async" src="img/sloapp-full.jpg" alt="The full SloApp screen: inputs, gradient scale and landing check"></div><figcaption>The whole tool, one screen</figcaption></figure>
-      <div class="stack" style="--c:7/13;--r:1;--o:96px;--mc:1/-1">
-        <figure><div class="shot"><img loading="lazy" decoding="async" src="img/sloapp-inputs.jpg" alt="SloApp inputs: start level, end level, distance, gradient and level difference with lock toggles"></div><figcaption>01 Put in any two values and it solves the rest</figcaption></figure>
-        <figure><div class="shot"><img loading="lazy" decoding="async" src="img/sloapp-landing.jpg" alt="Gradient scale and landing check showing an intermediate landing is required"></div><figcaption>02 Gradient scale and landing check</figcaption></figure>
+    <div class="jgal">
+      <div class="jrow">
+        <figure style="--r:0.558"><img loading="lazy" decoding="async" src="img/sloapp-full.jpg" alt="The full SloApp screen: inputs, gradient scale and landing check" style="aspect-ratio:0.558"><figcaption>The whole tool, one screen</figcaption></figure>
+        <figure style="--r:0.944"><img loading="lazy" decoding="async" src="img/sloapp-inputs.jpg" alt="SloApp inputs: start level, end level, distance, gradient and level difference with lock toggles" style="aspect-ratio:0.944"><figcaption>01 Put in any two values and it solves the rest</figcaption></figure>
+        <i class="mbr"></i>
+        <figure style="--r:1.333"><img loading="lazy" decoding="async" src="img/sloapp-landing.jpg" alt="Gradient scale and landing check showing an intermediate landing is required" style="aspect-ratio:1.333"><figcaption>02 Gradient scale and landing check</figcaption></figure>
       </div>
     </div>
   </section>
@@ -359,10 +399,15 @@
         <a class="btn" href="https://matheusamud.github.io/Dodgy-Dublin-Redemption/" target="_blank" rel="noopener">Play the game</a>
       </div>
     </div>
-    <div class="gallery g">
-      <figure class="" style="--c:1/10;--r:1;--o:0px;--a:start;--mc:1/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/ddr-wheel.jpg" alt="Two friends outside a shop at night, a lone bike wheel locked to a pole: Is that your bike? Just the wheel left, buddy."><figcaption>On the night out, all that's left of the bike from stage one</figcaption></figure>
-      <figure class="" style="--c:3/8;--r:2;--o:40px;--a:start;--mc:1/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/ddr-queue.jpg" alt="A queue outside a pizza place in the city centre, someone standing on another's head"><figcaption>The queue for a slice in the city centre</figcaption></figure>
-      <figure class="" style="--c:8/13;--r:2;--o:140px;--a:start;--mc:2/-1;--mo:0px"><img loading="lazy" decoding="async" src="img/ddr-bouncer.jpg" alt="A bouncer asks how many drinks you've had, with two answers to pick from"><figcaption>The bouncer question</figcaption></figure>
+    <div class="jgal">
+      <div class="jrow">
+        <figure style="--r:1.778"><img loading="lazy" decoding="async" src="img/ddr-wheel.jpg" alt="Two friends outside a shop at night, a lone bike wheel locked to a pole: Is that your bike? Just the wheel left, buddy." style="aspect-ratio:1.778"><figcaption>On the night out, all that's left of the bike from stage one</figcaption></figure>
+      </div>
+      <div class="jrow">
+        <figure style="--r:1.778"><img loading="lazy" decoding="async" src="img/ddr-queue.jpg" alt="A queue outside a pizza place in the city centre, someone standing on another's head" style="aspect-ratio:1.778"><figcaption>The queue for a slice in the city centre</figcaption></figure>
+        <i class="mbr"></i>
+        <figure style="--r:1.778"><img loading="lazy" decoding="async" src="img/ddr-bouncer.jpg" alt="A bouncer asks how many drinks you've had, with two answers to pick from" style="aspect-ratio:1.778"><figcaption>The bouncer question</figcaption></figure>
+      </div>
     </div>
   </section>
 
